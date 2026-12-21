@@ -1,0 +1,28 @@
+
+#circle {
+    height: 100px;
+    width: 100px;
+    background-color: green;
+    border-radius: 50%;
+}
+
+#navbar {
+    height: 60px;
+    background-color: #0f1111;
+}
+
+#logo {
+    color: #f08804;
+    font-size: 25px;
+}
+
+a {
+    color: white;
+    text-decoration: none;
+    margin-right: 150px;
+}
+
+button {
+    background-color: #f08804;
+    color: white;
+}

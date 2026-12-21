@@ -1,0 +1,35 @@
+
+#navbar {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    list-style-type: none;
+    background-color: black;
+    height: 60px;
+    padding: 0;
+}
+
+a {
+    color: white;
+    text-decoration: none;
+}
+
+#outer {
+    height: 300px;
+    width: 300px;
+    background-color: lightblue;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#inner {
+    height: 100px;
+    width: 100px;
+    background-color: green;
+    color: white;
+    align-self: flex-end;
+}
+
+/* Q3: align-self has higher priority than align-items because it overrides the parent's alignment
+       for an individual flex item. */

@@ -1,0 +1,21 @@
+body {
+    min-height: 200vh;
+}
+
+p {
+    margin-right: 220px;
+}
+
+#nature {
+    height: 200px;
+    width: 200px;
+    background-image: url("nature.jpg");
+    background-size: cover;
+    background-position: center;
+    color: white;
+    text-align: center;
+    position: fixed;
+    right: 0;
+    top: 100px;
+    z-index: 1;
+}
